@@ -1,3 +1,5 @@
+import fs from "fs";
+import path from "path";
 import express from "express";
 import cors from "cors";
 import connectDB from "./config/db.js";
@@ -8,6 +10,12 @@ dotenv.config();
 
 connectDB();
 const app = express();
+const uploadDir = path.join(process.cwd(), "uploads");
+
+if (!fs.existsSync(uploadDir)) {
+  fs.mkdirSync(uploadDir, { recursive: true });
+  console.log("Uploads folder created");
+}
 
 app.use(cors());
 app.use(express.json());
