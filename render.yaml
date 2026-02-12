@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "name": "mern-internship-task",
+  "builds": {
+    "render": {
+      "buildCommand": "npm run build",
+      "outputPath": "dist",
+      "installCommand": "npm install",
+      "rootDir": "client"
+    }
+  }
+}
