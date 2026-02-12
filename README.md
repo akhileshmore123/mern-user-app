@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MERN Internship Task
 
 A professional user management application built with the MERN stack.
@@ -86,3 +87,6 @@ MONGODB_URI=mongodb://localhost:27017/merndb
 
 ## Deployment
 This application is configured for deployment on Render.com with automatic builds from the main branch.
+=======
+# mern-user-app
+>>>>>>> f992dd68a201ec5eb5a88160b911a1b26ef5d835

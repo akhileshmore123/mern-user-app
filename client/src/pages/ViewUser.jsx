@@ -109,11 +109,11 @@ export default function ViewUser() {
               <div className="mb-4">
                 {user.profile ? (
                   <img
-                    src={`http://localhost:4000/uploads/${user.profile}`}
+                    src={`${import.meta.env.VITE_API_URL.replace('/api','')}/uploads/${user.profile}`}
                     alt={`${user.firstName} ${user.lastName}`}
                     className="profile-img profile-img-lg mb-3"
                     onError={(e) => {
-                      e.target.src = `data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120"><rect width="120" height="120" fill="%23e9ecef"/><circle cx="60" cy="45" r="20" fill="%236c757d"/><ellipse cx="60" cy="90" rx="35" ry="25" fill="%236c757d"/></svg>`;
+                      e.target.src = `data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180"><rect width="180" height="180" fill="%23e9ecef"/><circle cx="90" cy="67" r="30" fill="%236c757d"/><ellipse cx="90" cy="135" rx="52" ry="37" fill="%236c757d"/></svg>`;
                     }}
                   />
                 ) : (

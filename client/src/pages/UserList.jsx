@@ -262,13 +262,13 @@ export default function UserList() {
                           <div className="position-relative">
                             {user.profile ? (
                               <img
-                                src={`http://localhost:4000/uploads/${user.profile}`}
+                                src={`${import.meta.env.VITE_API_URL.replace('/api','')}/uploads/${user.profile}`}
                                 alt={`${user.firstName} ${user.lastName}`}
                                 className="profile-img profile-img-sm"
                                 onLoad={() => console.log('Image loaded successfully:', user.profile)}
                                 onError={(e) => {
                                   console.error('Image failed to load:', user.profile);
-                                  console.error('Image URL:', `http://localhost:4000/uploads/${user.profile}`);
+                                  console.error('Image URL:', `${import.meta.env.VITE_API_URL.replace('/api','')}/uploads/${user.profile}`);
                                   e.target.style.display = 'none';
                                   e.target.nextElementSibling.style.display = 'flex';
                                 }}
